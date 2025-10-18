@@ -1,0 +1,14 @@
+D:\Programming\Programming_Languages\Csharp\OOPTest\bin\Debug\net8.0\OOPTest.exe
+D:\Programming\Programming_Languages\Csharp\OOPTest\bin\Debug\net8.0\OOPTest.deps.json
+D:\Programming\Programming_Languages\Csharp\OOPTest\bin\Debug\net8.0\OOPTest.runtimeconfig.json
+D:\Programming\Programming_Languages\Csharp\OOPTest\bin\Debug\net8.0\OOPTest.dll
+D:\Programming\Programming_Languages\Csharp\OOPTest\bin\Debug\net8.0\OOPTest.pdb
+D:\Programming\Programming_Languages\Csharp\OOPTest\obj\Debug\net8.0\OOPTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\Programming_Languages\Csharp\OOPTest\obj\Debug\net8.0\OOPTest.AssemblyInfoInputs.cache
+D:\Programming\Programming_Languages\Csharp\OOPTest\obj\Debug\net8.0\OOPTest.AssemblyInfo.cs
+D:\Programming\Programming_Languages\Csharp\OOPTest\obj\Debug\net8.0\OOPTest.csproj.CoreCompileInputs.cache
+D:\Programming\Programming_Languages\Csharp\OOPTest\obj\Debug\net8.0\OOPTest.dll
+D:\Programming\Programming_Languages\Csharp\OOPTest\obj\Debug\net8.0\refint\OOPTest.dll
+D:\Programming\Programming_Languages\Csharp\OOPTest\obj\Debug\net8.0\OOPTest.pdb
+D:\Programming\Programming_Languages\Csharp\OOPTest\obj\Debug\net8.0\OOPTest.genruntimeconfig.cache
+D:\Programming\Programming_Languages\Csharp\OOPTest\obj\Debug\net8.0\ref\OOPTest.dll
